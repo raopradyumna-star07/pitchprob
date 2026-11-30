@@ -1,8 +1,19 @@
-# Starting point; choose match/season boundaries to prevent data leakage.
+# Match-level chronological partitions, applied independently per league-season.
 random_seed: 42
 strategy: chronological
+output_path: data/processed/splits.json
+unit: match
+group_by_matchday_when_available: true
+fractions:
+  train: 0.60
+  val_tune: 0.10
+  val_cal: 0.10
+  test_id: 0.20
 
-# Replace these placeholders with concrete seasons, dates, or match IDs.
-train: []
-validation: []
-test: []
+# Dedicated evaluation definitions. Held-out league IDs must come from the manifest.
+lolo:
+  enabled: true
+  held_out_competition_ids: []
+domain_shift:
+  enabled: true
+  international_role: international

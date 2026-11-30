@@ -1,0 +1,35 @@
+# Paths are relative to the repository root unless absolute.
+statsbomb_root: data/raw/statsbomb
+manifest_path: data/processed/dataset_manifest.json
+spadl_output: data/processed/spadl
+audit_report_path: data/processed/catalogue_audit.json
+
+# Big Five names are a selection target only; availability is decided from the audit.
+primary_competitions:
+  - Premier League
+  - La Liga
+  - Bundesliga
+  - Serie A
+  - Ligue 1
+primary_league_count: 5
+minimum_matches_per_league: 250
+minimum_fallback_leagues: 3
+international_markers:
+  - International
+domestic_exclude_markers:
+  - cup
+  - copa
+  - coupe
+  - pokal
+  - tournament
+  - champions league
+  - europa league
+  - super cup
+  - community shield
+  - world cup
+include_international: false
+
+# Optional socceraction StatsBomb fidelity overrides (null delegates documented
+# inference to socceraction and the selected mode is recorded in output metadata).
+xy_fidelity_version: null
+shot_fidelity_version: null
