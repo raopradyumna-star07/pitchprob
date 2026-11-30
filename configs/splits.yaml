@@ -1,0 +1,8 @@
+# Starting point; choose match/season boundaries to prevent data leakage.
+random_seed: 42
+strategy: chronological
+
+# Replace these placeholders with concrete seasons, dates, or match IDs.
+train: []
+validation: []
+test: []
